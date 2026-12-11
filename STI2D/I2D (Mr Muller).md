@@ -546,3 +546,5 @@ _Exemple: Drone_
 
 Calcul de N2 
 N2 = (2πN2)/60 = (2 x π x ω2)/60 = (60 x ω2)/2π = -187,45
+
+Conclusion : La vitesse est réduite et tourne à 187 trs/min
