@@ -532,5 +532,5 @@ Z1 = 12 dents
 Z2 = 64 dents
 N1 ) 1000 trs/min
 
-Calculer la vitesse N2 : ==ωs/ωe = (-1)==
+Calculer la vitesse N2 : ==ωs/ωe = (-1)^n==
 
