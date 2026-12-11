@@ -550,4 +550,7 @@ N2 = (2πN2)/60 = (2 x π x ω2)/60 = (60 x ω2)/2π = -187,45
 Conclusion : La vitesse est réduite et tourne à 187 trs/min à cette vitesse le drone ne décole pas 
 
 Pbq : Pour que le drne puisse décoler l'hélice doit tourner à 3000 trs/min
-Si N2 = 3000 trs/min trouver  
+Si N2 = 3000 trs/min trouver ω2 et N1 et ω1
+Si j'ai le même réducteur à savoir :
+Z1 = 12 dents
+Z2 = 64 dens
