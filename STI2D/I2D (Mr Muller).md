@@ -528,8 +528,8 @@ Exemple : Ø100 H11 d11
 ---
 #### 2 ) Caractéristique cinématique
 
-Z1 = 12 dents
-Z2 = 64 dents
+Z1 = 12 dents (roue motrice)
+Z2 = 64 dents (roue r)
 N1 ) 1000 trs/min
 
 Calculer la vitesse N2 : ==ωs/ωe = ((-1)^n)Zmenantes/Zmenées==
