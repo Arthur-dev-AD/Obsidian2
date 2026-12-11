@@ -524,3 +524,6 @@ Exemple : Ø100 H11 d11
 
 ![[Diagram.svg]]
 
+
+---
+#### 2 ) 
