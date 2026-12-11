@@ -542,4 +542,4 @@ Zmenées : Nombre de dents de la roue réceptrice
 
 _Exemple: Drone_
 ω1 = (2πN1)/60 = (2 x π x 1000)/60 = 104,719755 rad/s
-ω2/ω1 = ((-1)^n)Zmenantes/Zmenées = ω2/104,719755 = ((-1)^1)12/64
+ω2/ω1 = ((-1)^n)Zmenantes/Zmenées = ω2/104,719755 = ((-1)^1)12/64 =
