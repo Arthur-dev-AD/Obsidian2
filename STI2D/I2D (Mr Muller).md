@@ -534,3 +534,8 @@ N1 ) 1000 trs/min
 
 Calculer la vitesse N2 : ==ωs/ωe = ((-1)^n)Zmenantes/Zmenées==
 
+ωs : 
+ωe :
+n :
+Zmenantes :
+
