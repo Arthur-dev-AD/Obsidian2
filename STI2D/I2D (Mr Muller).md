@@ -536,6 +536,6 @@ Calculer la vitesse N2 : ==ωs/ωe = ((-1)^n)Zmenantes/Zmenées==
 
 ωs : Vitesse angulaire en ras/s à la sortie
 ωe : vitesse Angulaire en rad/s à l'entrée
-n : nombre de c
+n : nombre de contact exterieur
 Zmenantes :
 Zmenées :
