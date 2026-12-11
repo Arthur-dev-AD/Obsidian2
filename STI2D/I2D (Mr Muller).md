@@ -534,8 +534,8 @@ N1 ) 1000 trs/min
 
 Calculer la vitesse N2 : ==ωs/ωe = ((-1)^n)Zmenantes/Zmenées==
 
-ωs : 
-ωe :
+ωs : Vitesse angulaire en ras/s
+ωe : vitesse Angulaire en rad/s
 n :
 Zmenantes :
-
+Zmenées :
