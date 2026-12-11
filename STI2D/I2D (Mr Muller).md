@@ -537,5 +537,5 @@ Calculer la vitesse N2 : ==ωs/ωe = ((-1)^n)Zmenantes/Zmenées==
 ωs : Vitesse angulaire en ras/s à la sortie
 ωe : vitesse Angulaire en rad/s à l'entrée
 n : nombre de contact exterieur
-Zmenantes : Nombre de dents de 
-Zmenées :
+Zmenantes : Nombre de dents de la roue motrice
+Zmenées : Nombre de dents de la roue 
