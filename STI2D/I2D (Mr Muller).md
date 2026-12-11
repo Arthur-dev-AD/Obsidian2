@@ -541,5 +541,5 @@ Zmenantes : Nombre de dents de la roue motrice
 Zmenées : Nombre de dents de la roue réceptrice
 
 _Exemple: Drone_
-ω1 = 
+ω1 = (2)
 ω2/ω1 = ((-1)^n)Zmenantes/Zmenées = ωs/ωe = ((-1)^1)12/64
