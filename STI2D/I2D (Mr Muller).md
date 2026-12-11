@@ -554,3 +554,6 @@ Si N2 = 3000 trs/min trouver ω2 et N1 et ω1
 Si j'ai le même réducteur à savoir :
 Z1 = 12 dents
 Z2 = 64 dens
+
+ω1 = (2πN1)/60 = (2 x π x 1000)/60 = 104,719755 rad/s
+ω2/ω1 = ((-1)^n)Zmenantes/Zmenées = ω2/104,719755 = ((-1)^1)12/64 = ω2/104,719755 = ((-1)^1 ) x 0,1875 = -0,1875 x 104,7 = 19,63 Rad/s
