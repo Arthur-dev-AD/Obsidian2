@@ -539,3 +539,6 @@ Calculer la vitesse N2 : ==ωs/ωe = ((-1)^n)Zmenantes/Zmenées==
 n : nombre de contact exterieur
 Zmenantes : Nombre de dents de la roue motrice
 Zmenées : Nombre de dents de la roue réceptrice
+
+en locurence
+
