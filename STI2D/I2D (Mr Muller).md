@@ -634,17 +634,17 @@ $r=\frac{N_{\text{sortie}}}{N_{\text{entrée}}} =\frac{Z_{\text{menante}}}{Z_{\t
 
 La roue 1 entraîne la roue 2.
 
-\[ r_{12}=\frac{Z_1}{Z_2} =\frac{32}{18} \]
+$r_{12}=\frac{Z_1}{Z_2} =\frac{32}{18}$
 
-\[ \boxed{r_{12}=1,78} \]
+$\boxed{r_{12}=1,78}$
 
 Calcul de la vitesse de la roue 2 :
 
-\[ N_2=N_1\times r_{12} \]
+$N_2=N_1\times r_{12}$
 
-\[ N_2=100\times1,78 \]
+$N_2=100\times1,78$
 
-\[ \boxed{N_2=177,78\ tr/min} \]
+$\boxed{N_2=177,78\ tr/min}$
 
 ### **B. Rapport entre les roues 3 et 4**
 
