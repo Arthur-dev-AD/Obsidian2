@@ -580,7 +580,7 @@ $r=\frac{d}{2}$
 
 **Diamètre extérieur :**
 
-\[ d_e=m(Z+2) \]
+$d_e=m(Z+2)$
 
 **Diamètre de pied :**
 
