@@ -663,7 +663,7 @@ Calcul de la vitesse de sortie :
 
 \[ N_4=N_3\times r_{34} \]
 
-\[ N_4=177,78\times3,8 \]
+\[ N_4=177,78\times3,8$
 
 $\boxed{N_4=675,56\ tr/min}$
 
