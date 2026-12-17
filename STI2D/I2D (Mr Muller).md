@@ -660,7 +660,7 @@ Puisque les roues 2 et 3 sont solidaires du même arbre :
 
 Calcul de la vitesse de sortie :
 
-\[ N_4=N_3\times r_{34} \]
+$N_4=N_3\times r_{34}$
 
 $N_4=177,78\times3,8$
 
