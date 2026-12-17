@@ -666,6 +666,22 @@ $N_4=177,78\times3,8$
 
 $\boxed{N_4=675,56\ tr/min}$
 
+### **C. Rapport global de transmission**
+
+Le rapport global est le produit des deux rapports :
+
+$r_g=r_{12}\times r_{34}$
+
+$r_g=1,78\times3,8$
+
+En utilisant les valeurs exactes :
+
+$r_g=\frac{32}{18}\times\frac{38}{10}$
+
+$\boxed{r_g=6,756}$
+
+**Interprétation :** la vitesse de sortie est environ 6,76 fois supérieure à la vitesse de pédalage. Il s'agit donc d'un système multiplicateur de vitesse.
+
 Troisièmement : Représenter le résultat sous forme de schéma bloc en précisant la vitesse d'entrée, la vitesse intermédiaire et de sortie
 
 
