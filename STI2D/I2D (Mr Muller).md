@@ -608,7 +608,7 @@ $d_{f1}=0,6(32-2,5)=\boxed{17,7\ mm}$
 
 - Diamètre primitif :
 
-\[ d_2=0,6\times18=\boxed{10,8\ mm} \]
+$d_2=0,6\times18=\boxed{10,8\ mm}$
 
 - Rayon primitif :
 
