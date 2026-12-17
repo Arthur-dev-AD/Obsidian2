@@ -687,3 +687,41 @@ Troisièmement : Représenter le résultat sous forme de schéma bloc en précis
 ![[Pasted image 20261217135436.png]]
 
 Quatrièmement : Si la puissance musculaire du cycliste vaut 100w et que le rendement par contact vaut 0,95, calculez la puissance intermédiaire et de sortie
+
+**Données :**
+
+$P_{\text{entrée}}=100\ W$
+
+\[ \eta=0,95 \]
+
+La formule du rendement est :
+
+\[ \eta=\frac{P_{\text{sortie}}}{P_{\text{entrée}}} \]
+
+Donc :
+
+\[ P_{\text{sortie}}=\eta\times P_{\text{entrée}} \]
+
+### **A. Puissance intermédiaire**
+
+Après le premier contact entre les roues 1 et 2 :
+
+\[ P_{\text{int}}=0,95\times100 \]
+
+\[ \boxed{P_{\text{int}}=95\ W} \]
+
+### **B. Puissance finale de sortie**
+
+Après le deuxième contact entre les roues 3 et 4 :
+
+\[ P_{\text{sortie}}=0,95\times95 \]
+
+\[ P_{\text{sortie}}=90,25 \]
+
+\[ \boxed{P_{\text{sortie}}=90,25\ W} \]
+
+Le rendement global est donc :
+
+\[ \eta_g=0,95\times0,95 \]
+
+\[ \boxed{\eta_g=0,9025=90,25\%} \]
