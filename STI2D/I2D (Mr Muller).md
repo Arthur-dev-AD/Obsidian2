@@ -652,11 +652,11 @@ La roue 3 entraîne la roue 4.
 
 \[ r_{34}=\frac{Z_3}{Z_4} =\frac{38}{10} \]
 
-\[ \boxed{r_{34}=3,8} \]
+$/boxed{r_{34}=3,8}$
 
 Puisque les roues 2 et 3 sont solidaires du même arbre :
 
-\[ N_3=N_2=177,78\ tr/min \]
+$N_3=N_2=177,78\ tr/min$
 
 Calcul de la vitesse de sortie :
 
