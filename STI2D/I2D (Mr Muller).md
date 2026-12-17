@@ -573,11 +573,10 @@ La vitesse de pédalage du cycliste vaut 100 tours /min
 Premièrement , calculez les caractéristique géométriques de la roue 1 et 2
 **Diamètre primitif :**
 
-\[ d=m\times Z \]
-
+\[ d=m\times Z$
 **Rayon primitif :**
 
-\[ r=\frac{d}{2} \]
+\[ r=\frac{d}{2} $
 
 **Diamètre extérieur :**
 
@@ -663,7 +662,7 @@ Calcul de la vitesse de sortie :
 
 \[ N_4=N_3\times r_{34} \]
 
-\[ N_4=177,78\times3,8$
+$N_4=177,78\times3,8$
 
 $\boxed{N_4=675,56\ tr/min}$
 
