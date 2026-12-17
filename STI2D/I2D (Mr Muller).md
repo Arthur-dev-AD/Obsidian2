@@ -590,11 +590,11 @@ $d_f=m(Z-2,5)$
 
 - Diamètre primitif :
 
-\[ d_1=0,6\times32=\boxed{19,2\ mm} \]
+$d_1=0,6\times32=\boxed{19,2\ mm}$
 
 - Rayon primitif :
 
-\[ r_1=\frac{19,2}{2}=\boxed{9,6\ mm} \]
+$r_1=\frac{19,2}{2}=\boxed{9,6\ mm}$
 
 - Diamètre extérieur :
 
