@@ -628,7 +628,7 @@ Deuxièmement, calculez le rapport de transmission entre 1 et 2, 3 et 4 puis le 
 
 On utilise la formule du rapport de transmission d'un engrenage :
 
-\[ r=\frac{N_{\text{sortie}}}{N_{\text{entrée}}} =\frac{Z_{\text{menante}}}{Z_{\text{menée}}} \]
+$r=\frac{N_{\text{sortie}}}{N_{\text{entrée}}} =\frac{Z_{\text{menante}}}{Z_{\text{menée}}}$
 
 ### **A. Rapport entre les roues 1 et 2**
 
