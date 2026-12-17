@@ -625,7 +625,47 @@ Premièrement , calculez les caractéristique géométriques de la roue 1 et 2
 
 Deuxièmement, calculez le rapport de transmission entre 1 et 2, 3 et 4 puis le rapport global
 
+## **2. Calcul des rapports de transmission**
 
+On utilise la formule du rapport de transmission d'un engrenage :
+
+\[ r=\frac{N_{\text{sortie}}}{N_{\text{entrée}}} =\frac{Z_{\text{menante}}}{Z_{\text{menée}}} \]
+
+### **A. Rapport entre les roues 1 et 2**
+
+La roue 1 entraîne la roue 2.
+
+\[ r_{12}=\frac{Z_1}{Z_2} =\frac{32}{18} \]
+
+\[ \boxed{r_{12}=1,78} \]
+
+Calcul de la vitesse de la roue 2 :
+
+\[ N_2=N_1\times r_{12} \]
+
+\[ N_2=100\times1,78 \]
+
+\[ \boxed{N_2=177,78\ tr/min} \]
+
+### **B. Rapport entre les roues 3 et 4**
+
+La roue 3 entraîne la roue 4.
+
+\[ r_{34}=\frac{Z_3}{Z_4} =\frac{38}{10} \]
+
+\[ \boxed{r_{34}=3,8} \]
+
+Puisque les roues 2 et 3 sont solidaires du même arbre :
+
+\[ N_3=N_2=177,78\ tr/min \]
+
+Calcul de la vitesse de sortie :
+
+\[ N_4=N_3\times r_{34} \]
+
+\[ N_4=177,78\times3,8 \]
+
+\[ \boxed{N_4=675,56\ tr/min} \]
 Troisièmement : Représenter le résultat sous forme de schéma bloc en précisant la vitesse d'entrée, la vitesse intermédiaire et de sortie
 
 
