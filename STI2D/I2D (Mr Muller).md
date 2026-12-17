@@ -571,7 +571,57 @@ Module : 0,6
 La vitesse de pédalage du cycliste vaut 100 tours /min
 
 Premièrement , calculez les caractéristique géométriques de la roue 1 et 2
+**Diamètre primitif :**
 
+\[ d=m\times Z \]
+
+**Rayon primitif :**
+
+\[ r=\frac{d}{2} \]
+
+**Diamètre extérieur :**
+
+\[ d_e=m(Z+2) \]
+
+**Diamètre de pied :**
+
+\[ d_f=m(Z-2,5) \]
+
+### **Roue 1 :** \(Z_1=32\)
+
+- Diamètre primitif :
+
+\[ d_1=0,6\times32=\boxed{19,2\ mm} \]
+
+- Rayon primitif :
+
+\[ r_1=\frac{19,2}{2}=\boxed{9,6\ mm} \]
+
+- Diamètre extérieur :
+
+\[ d_{e1}=0,6(32+2)=\boxed{20,4\ mm} \]
+
+- Diamètre de pied :
+
+\[ d_{f1}=0,6(32-2,5)=\boxed{17,7\ mm} \]
+
+### **Roue 2 :** \(Z_2=18\)
+
+- Diamètre primitif :
+
+\[ d_2=0,6\times18=\boxed{10,8\ mm} \]
+
+- Rayon primitif :
+
+\[ r_2=\frac{10,8}{2}=\boxed{5,4\ mm} \]
+
+- Diamètre extérieur :
+
+\[ d_{e2}=0,6(18+2)=\boxed{12\ mm} \]
+
+- Diamètre de pied :
+
+\[ d_{f2}=0,6(18-2,5)=\boxed{9,3\ mm} \]
 
 Deuxièmement, calculez le rapport de transmission entre 1 et 2, 3 et 4 puis le rapport global
 
