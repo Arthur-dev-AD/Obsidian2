@@ -666,6 +666,7 @@ Calcul de la vitesse de sortie :
 \[ N_4=177,78\times3,8 \]
 
 \[ \boxed{N_4=675,56\ tr/min} \]
+
 Troisièmement : Représenter le résultat sous forme de schéma bloc en précisant la vitesse d'entrée, la vitesse intermédiaire et de sortie
 
 
