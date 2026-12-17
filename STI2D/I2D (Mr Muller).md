@@ -573,10 +573,10 @@ La vitesse de pédalage du cycliste vaut 100 tours /min
 Premièrement , calculez les caractéristique géométriques de la roue 1 et 2
 **Diamètre primitif :**
 
-\[ d=m\times Z$
+$d=m\times Z$
 **Rayon primitif :**
 
-\[ r=\frac{d}{2} $
+$r=\frac{d}{2}$
 
 **Diamètre extérieur :**
 
