@@ -612,15 +612,15 @@ $d_2=0,6\times18=\boxed{10,8\ mm}$
 
 - Rayon primitif :
 
-\[ r_2=\frac{10,8}{2}=\boxed{5,4\ mm} \]
+$r_2=\frac{10,8}{2}=\boxed{5,4\ mm}$
 
 - Diamètre extérieur :
 
-\[ d_{e2}=0,6(18+2)=\boxed{12\ mm} \]
+$d_{e2}=0,6(18+2)=\boxed{12\ mm}$
 
 - Diamètre de pied :
 
-\[ d_{f2}=0,6(18-2,5)=\boxed{9,3\ mm} \]
+$d_{f2}=0,6(18-2,5)=\boxed{9,3\ mm}$
 
 Deuxièmement, calculez le rapport de transmission entre 1 et 2, 3 et 4 puis le rapport global
 
