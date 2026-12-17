@@ -598,7 +598,7 @@ $r_1=\frac{19,2}{2}=\boxed{9,6\ mm}$
 
 - Diamètre extérieur :
 
-\[ d_{e1}=0,6(32+2)=\boxed{20,4\ mm} \]
+$d_{e1}=0,6(32+2)=\boxed{20,4\ mm}$
 
 - Diamètre de pied :
 
