@@ -564,7 +564,7 @@ Exemple 2 : pedalite
 
 Z1 : 32 dents
 Z2 : 18 dents
-Z3 
-
+Z3 : 38 dents
+Z4 : 
 
 
