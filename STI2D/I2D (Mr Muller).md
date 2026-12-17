@@ -650,7 +650,7 @@ $\boxed{N_2=177,78\ tr/min}$
 
 La roue 3 entraîne la roue 4.
 
-\[ r_{34}=\frac{Z_3}{Z_4} =\frac{38}{10} \]
+$r_{34}=\frac{Z_3}{Z_4} =\frac{38}{10}$
 
 $\boxed{r_{34}=3,8}$
 
