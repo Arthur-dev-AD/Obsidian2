@@ -573,4 +573,7 @@ La vitesse de pédalage du cycliste vaut 100 tours /min
 Premièrement , calculez les caractéristique géometriques de la roue 1 et 2
 
 
-Deuxièmement, calculez le rapport de transmission entre 1 et 2, 3 et 4 
+Deuxièmement, calculez le rapport de transmission entre 1 et 2, 3 et 4 puis le rapport global
+
+
+Troisièmement : 
