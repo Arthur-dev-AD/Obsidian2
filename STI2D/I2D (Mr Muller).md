@@ -560,11 +560,12 @@ Z2 = 64 dens
 
 N1 = (2πN1)/60 = (2 x π x ω1)/60 = (60 x -1 675,5160 )/2π = -15999,99922 tr/min
 
-Exemple 2 : pedalite
+Exemple 2 : pedalight
 
 Z1 : 32 dents
 Z2 : 18 dents
 Z3 : 38 dents
-Z4 : 
+Z4 : 10 dents
+Module : 0,6
 
 
