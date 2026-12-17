@@ -684,6 +684,6 @@ $\boxed{r_g=6,756}$
 
 Troisièmement : Représenter le résultat sous forme de schéma bloc en précisant la vitesse d'entrée, la vitesse intermédiaire et de sortie
 
-
+![[Pasted image 20261217135436.png]]
 
 Quatrièmement : Si la puissance musculaire du cycliste vaut 100w et que le rendement par contact vaut 0,95, calculez la puissance intermédiaire et de sortie
