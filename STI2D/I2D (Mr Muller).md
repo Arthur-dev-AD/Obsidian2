@@ -580,4 +580,4 @@ Troisièmement : Représenter le résultat sous forme de schéma bloc en précis
 
 
 
-Quatrièmement : Si la 
+Quatrièmement : Si la puissance musculaire du cycliste vaut 
