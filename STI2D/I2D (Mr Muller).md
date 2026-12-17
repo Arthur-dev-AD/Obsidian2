@@ -570,4 +570,4 @@ Module : 0,6
 
 La vitesse de pédalage du cycliste vaut 100 tours /min
 
-Premièrement , calcul
+Premièrement , calculez les caractéristique 
