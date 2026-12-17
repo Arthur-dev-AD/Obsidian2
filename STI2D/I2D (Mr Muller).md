@@ -576,4 +576,4 @@ Premièrement , calculez les caractéristique géométriques de la roue 1 et 2
 Deuxièmement, calculez le rapport de transmission entre 1 et 2, 3 et 4 puis le rapport global
 
 
-Troisièmement : Représenter le résultat sous forme de schéma bloc en précisant 
+Troisièmement : Représenter le résultat sous forme de schéma bloc en précisant la vitesse d'entrée, la vitesse 
