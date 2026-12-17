@@ -580,4 +580,4 @@ Troisièmement : Représenter le résultat sous forme de schéma bloc en précis
 
 
 
-Quatrièmement : Si la puissance musculaire du cycliste vaut 100w et que 
+Quatrièmement : Si la puissance musculaire du cycliste vaut 100w et que le rendement par contact vaut 0,95
