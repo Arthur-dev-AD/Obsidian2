@@ -718,10 +718,10 @@ $P_{\text{sortie}}=0,95\times95$
 
 $P_{\text{sortie}}=90,25$
 
-boxed{P_{\text{sortie}}=90,25\ W}$
+$\boxed{P_{\text{sortie}}=90,25\ W}$
 
 Le rendement global est donc :
 
-\[ \eta_g=0,95\times0,95 \]
+$\eta_g=0,95\times0,95$
 
 \[ \boxed{\eta_g=0,9025=90,25\%} \]
