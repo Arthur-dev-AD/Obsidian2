@@ -714,9 +714,9 @@ Après le premier contact entre les roues 1 et 2 :
 
 Après le deuxième contact entre les roues 3 et 4 :
 
-\[ P_{\text{sortie}}=0,95\times95$
+$P_{\text{sortie}}=0,95\times95$
 
-\[ P_{\text{sortie}}=90,25 \]
+$P_{\text{sortie}}=90,25
 
 \[ \boxed{P_{\text{sortie}}=90,25\ W} \]
 
