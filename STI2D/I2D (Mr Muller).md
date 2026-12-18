@@ -692,7 +692,7 @@ Quatrièmement : Si la puissance musculaire du cycliste vaut 100w et que le rend
 
 $P_{\text{entrée}}=100\ W$
 
-\[ \eta=0,95 \]
+$\eta=0,95$
 
 La formule du rendement est :
 
