@@ -708,7 +708,7 @@ Après le premier contact entre les roues 1 et 2 :
 
 \[ P_{\text{int}}=0,95\times100 \]
 
-\[ \boxed{P_{\text{int}}=95\ W} \]
+$\boxed{P_{\text{int}}=95\ W} \]
 
 ### **B. Puissance finale de sortie**
 
