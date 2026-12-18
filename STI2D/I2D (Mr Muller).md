@@ -718,7 +718,7 @@ $P_{\text{sortie}}=0,95\times95$
 
 $P_{\text{sortie}}=90,25$
 
-\[ \boxed{P_{\text{sortie}}=90,25\ W} \]
+boxed{P_{\text{sortie}}=90,25\ W}$
 
 Le rendement global est donc :
 
