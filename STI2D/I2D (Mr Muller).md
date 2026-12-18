@@ -696,11 +696,11 @@ $\eta=0,95$
 
 La formule du rendement est :
 
-\[ \eta=\frac{P_{\text{sortie}}}{P_{\text{entrée}}} \]
+$\eta=\frac{P_{\text{sortie}}}{P_{\text{entrée}}}$
 
 Donc :
 
-\[ P_{\text{sortie}}=\eta\times P_{\text{entrée}} \]
+$P_{\text{sortie}}=\eta\times P_{\text{entrée}}$
 
 ### **A. Puissance intermédiaire**
 
