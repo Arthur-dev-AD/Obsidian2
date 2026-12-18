@@ -724,4 +724,4 @@ Le rendement global est donc :
 
 $\eta_g=0,95\times0,95$
 
-\[ \boxed{\eta_g=0,9025=90,25\%} \]
+$\boxed{\eta_g=0,9025=90,25\%}$
